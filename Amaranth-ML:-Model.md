@@ -2,6 +2,8 @@
 
 The goal of the Amaranth ML model is to classify dishes as low calorie or high calorie based on their title. To train this model, we made use of the [FDC Dataset](https://fdc.nal.usda.gov/download-datasets.html), which provides nutritional info on a multitude of products and dishes. Originally, this model was to be continually revised and updated to accommodate additional input modalities such as images, as well as additional outputs such as high/low fat, vegetable dense or not, etc. However, due to time constraints, we've opted to forego additions to the ML model in favor of a practical application of the model: the Amaranth Chrome Extension. More info about that coming soon.
 
+[What is "high calorie" and what is "low calorie"?](https://github.com/googleinterns/amaranth/wiki/Amaranth-ML:-Data-Analysis#what-is-low-calorie-and-what-is-high-calorie)
+
 ## Design
 
 ![Amaranth ML Model Design Diagram](https://raw.githubusercontent.com/googleinterns/amaranth/master/docs/img/model.png)
