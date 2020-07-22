@@ -25,9 +25,9 @@
 
 ## Distribution
 
-**TODO: Distrubution Graph here**
+![Calorie Distribtion in FDC Dataset](https://github.com/googleinterns/amaranth/blob/master/docs/img/fdc-calorie-dist.png?raw=true "Calorie Distribution in FDC Dataset")
 
-**TODO: KDE Graph here**
+![Kernel Density Estimate of Calories in FDC Dataset](https://github.com/googleinterns/amaranth/blob/master/docs/img/fdc-calorie-density.png?raw=true "Kernel Density Estimate of Calories in FDC Dataset")
 
 ### What is "Low Calorie" and what is "High Calorie"?
 
